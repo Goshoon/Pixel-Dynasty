@@ -1,4 +1,4 @@
-<h1><b>Pixel Dinasty - Sandbox </b></h1>
+![Pixel Dynasty Banner](Resources/Git/banner.png)
         Small sandbox game made using C++ and SDL2, based in games lie "Powder" and "The Sandbox".
 
 <b><h2> Features </h2></b>
