@@ -43,6 +43,7 @@ void Inititialize() // Iniciar SDL y SDL_Image
 
   LoadSounds();
 }
+
 void Quit() // Cerrar aplicacion
 {
   ImGui_ImplSDLRenderer2_Shutdown();
