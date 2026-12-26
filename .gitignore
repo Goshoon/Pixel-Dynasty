@@ -3,9 +3,11 @@
 imgui.ini
 *.dll
 *.data
+*.json
 
 # Ignorar folder
 /Dependencies/
 /Bin/
 /Objects/
 /Itch/
+/.vscode/
