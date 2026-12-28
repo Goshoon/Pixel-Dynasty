@@ -13,6 +13,8 @@
 #include <algorithm>
 #include <random>
 
+#include "layer.h"
+
 class Pixel
 {
 public:
@@ -21,8 +23,10 @@ public:
   Pixel(const Pixel& pixel);
   
   Material material = DYNAMIC;
+  Layer layer = DEFAULT;
   SDL_Rect position;
   Color color;
+
   bool moved = true;
   bool destroy = false;
   bool ignited = false;
@@ -58,6 +62,9 @@ public:
       >> moved;
   }
 
+  /* 
+    Change all this to take a 2D array
+  */
   bool CheckCollision(std::vector<Pixel*>& nearby);
   bool CheckCollision(std::vector<Pixel*>& nearby, int xoffset, int yoffset);
   bool CheckCollision(std::vector<Pixel*>& nearby, int xoffset, int yoffset, Material materialLookup);

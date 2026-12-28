@@ -5,12 +5,12 @@
 
 enum Layer
 {
+	NONE,
 	DEFAULT,		// DIRT, GRAVITY 
 	EXPLOSIVE,		// TNT
 	LIQUID,			// WATER
 	GAS,			// STEAM
 	SOLID			// CONCRETE
-
 };
 
 #endif
